@@ -1,25 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this reference architecture, please cite it as below."
-title: "Resilient and Trustworthy AIoT Systems — Reference Architecture"
+message: "If you use this software, please cite it using the metadata from this file."
 type: software
-authors:
-  - family-names: "<YOUR LAST NAME>"
-    given-names: "<YOUR FIRST NAME>"
-    orcid: "https://orcid.org/<YOUR ORCID, TBD>"
-    affiliation: "<YOUR INSTITUTION, TBD>"
-repository-code: "<REPOSITORY URL, TBD>"
-url: "<REPOSITORY URL, TBD>"
+title: "resilient-aiot-reference-architecture"
+abstract: >-
+  Reference architecture artifact and playbooks for resilient and trustworthy AIoT systems on commodity edge hardware, accompanying the dissertation "Resilient and Trustworthy AIoT Systems".
+version: 1.0.0                      # TODO: must match the release tag
+date-released: "YYYY-MM-DD"         # TODO: release date
+doi: 10.5281/zenodo.XXXXXXX         # TODO: version DOI reserved in Zenodo
 license: Apache-2.0
-date-released: "<YYYY-MM-DD, TBD>"
-# doi: "<DOI, TBD — Zenodo mints this on first tagged release; uncomment and fill in then>"
-preferred-citation:
-  type: article
-  title: "<CITATION: anchor article or kappa title, TBD — update once available>"
-  authors:
-    - family-names: "<YOUR LAST NAME>"
-      given-names: "<YOUR FIRST NAME>"
-      orcid: "https://orcid.org/<YOUR ORCID, TBD>"
-      affiliation: "<YOUR INSTITUTION, TBD>"
-  year: <YEAR, TBD>
-  doi: "<DOI, TBD>"
-  url: "<PUBLICATION URL, TBD>"
+repository-code: "https://github.com/robust-aiot/resilient-aiot-reference-architecture"
+keywords:
+  - AIoT
+  - edge computing
+  - resilience
+  - trustworthy AI
+  - reference architecture
+authors:
+  - family-names: Klemetti
+    given-names: Aarne
+    orcid: "https://orcid.org/0000-0001-7806-6585"
+    affiliation: "Aalto University"
+# TODO: add a preferred-citation block for the anchor article once it has a DOI.

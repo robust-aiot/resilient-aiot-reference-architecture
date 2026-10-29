@@ -1,5 +1,8 @@
 # Resilient AIoT Reference Architecture
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 ## What this is
 
 This repository is the public, citable **reference-architecture artifact**
@@ -26,7 +29,11 @@ architecture is designed against; this repository documents the
 architectural patterns and trade-offs themselves so they can be reused
 independently of that publication.
 
-`<CITATION: anchor article or kappa, TBD — update once available>`
+This repository supports the following article(s):
+
+- TODO: title, journal, DOI (or preprint DOI while under review)
+
+The results in the article were produced with release `v1.0.0`.
 
 A companion repository, `resilient-aiot-synthetic-benchmarks`, holds
 synthetic benchmarks that quantify some of the trade-offs discussed here.
@@ -48,15 +55,46 @@ synthetic benchmarks that quantify some of the trade-offs discussed here.
 
 ## How to cite this repository
 
-If you use this work, please cite it using the metadata in
-[`CITATION.cff`](CITATION.cff), or the anchor publication once available:
+Please cite the archived release, not the repository URL:
 
-`<CITATION: anchor article or kappa, TBD — update once available>`
+> A. Klemetti, "resilient-aiot-reference-architecture," v1.0.0, Zenodo, 2026.
+> doi:10.5281/zenodo.XXXXXXX
+
+GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff).
+
+## Using the examples
+
+The playbooks in `docs/` need no tooling. The one runnable example,
+`examples/sensor-bridge/bridge.py`, is illustrative; it uses Python's
+standard library plus PyYAML (`pip install pyyaml`) and Python 3.10 or
+newer (it uses `str | None` annotations).
+
+Tested with: TODO (exact Python and PyYAML versions).
 
 ## License
 
-Apache License, Version 2.0 — see [`LICENSE`](LICENSE). Update the
-copyright holder placeholder before publishing.
+- Code (including `examples/`): Apache-2.0, see [`LICENSE`](LICENSE).
+- Data and documentation (including `docs/`): CC BY 4.0, see
+  [`LICENSE-DATA`](LICENSE-DATA).
+
+## Author and contact
+
+- Aarne Klemetti, ORCID [0000-0001-7806-6585](https://orcid.org/0000-0001-7806-6585)
+- Contact: TODO (permanent, non-institutional email)
+
+## Acknowledgements and AI assistance
+
+Parts of this repository (code, tests and documentation) were developed with
+the assistance of Claude (Anthropic), including Claude Code, used as a coding
+and writing assistant (model versions: TODO). The author reviewed, tested and
+edited all AI-assisted output and is solely responsible for the content,
+correctness and licensing of this repository. Claude is not an author.
+
+Thanks to TODO for review feedback.
+
+## Changelog
+
+See [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Contributing
 

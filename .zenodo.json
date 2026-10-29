@@ -1,0 +1,28 @@
+{
+  "title": "resilient-aiot-reference-architecture",
+  "upload_type": "software",
+  "description": "Reference architecture artifact and playbooks for resilient and trustworthy AIoT systems on commodity edge hardware, accompanying the dissertation \"Resilient and Trustworthy AIoT Systems\".",
+  "creators": [
+    {
+      "name": "Klemetti, Aarne",
+      "affiliation": "Aalto University",
+      "orcid": "0000-0001-7806-6585"
+    }
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "AIoT",
+    "edge computing",
+    "resilience",
+    "trustworthy AI",
+    "reference architecture"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/robust-aiot/resilient-aiot-reference-architecture/tree/v1.0.0",
+      "scheme": "url"
+    }
+  ]
+}

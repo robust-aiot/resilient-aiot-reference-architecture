@@ -1,6 +1,6 @@
 # Resilient AIoT Reference Architecture
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23774812.svg)](https://doi.org/10.5281/zenodo.23774812)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ## What this is
@@ -58,7 +58,7 @@ synthetic benchmarks that quantify some of the trade-offs discussed here.
 Please cite the archived release, not the repository URL:
 
 > A. Klemetti, "resilient-aiot-reference-architecture," v1.0.0, Zenodo, 2026.
-> doi:10.5281/zenodo.XXXXXXX
+> doi:10.5281/zenodo.23774812
 
 GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff).
 

@@ -6,7 +6,7 @@ abstract: >-
   Reference architecture artifact and playbooks for resilient and trustworthy AIoT systems on commodity edge hardware, accompanying the dissertation "Resilient and Trustworthy AIoT Systems".
 version: 1.0.0                      # TODO: must match the release tag
 date-released: "YYYY-MM-DD"         # TODO: release date
-doi: 10.5281/zenodo.XXXXXXX         # TODO: version DOI reserved in Zenodo
+doi: 10.5281/zenodo.23774812         # TODO: version DOI reserved in Zenodo
 license: Apache-2.0
 repository-code: "https://github.com/robust-aiot/resilient-aiot-reference-architecture"
 keywords:

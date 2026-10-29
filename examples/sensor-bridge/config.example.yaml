@@ -1,0 +1,24 @@
+# Illustrative example only — copy to config.yaml and adapt.
+# No real broker host, credential, or topic name below; everything is a
+# placeholder to fill in for your own environment.
+
+broker:
+  # Use an address from a documentation-reserved range (RFC 5737) or your
+  # own resolvable hostname — never a real production host in shared docs.
+  host: "192.0.2.10"
+  port: 1883
+  # Credentials belong in a secret store or environment variable, never
+  # committed here. This field documents that one is expected, not a value.
+  auth_env_var: "SENSOR_BRIDGE_BROKER_PASSWORD"
+
+subscribe:
+  topic: "site/<SITE_ID>/sensors/<DEVICE_ID>/raw"
+  qos: 1
+
+publish:
+  topic: "site/<SITE_ID>/sensors/<DEVICE_ID>/normalized"
+  qos: 1
+
+transform:
+  # Name of the transform function to apply; see bridge.py TRANSFORMS.
+  name: "identity"

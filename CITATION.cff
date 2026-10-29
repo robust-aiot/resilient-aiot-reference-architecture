@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this reference architecture, please cite it as below."
+title: "Resilient and Trustworthy AIoT Systems — Reference Architecture"
+type: software
+authors:
+  - family-names: "<YOUR LAST NAME>"
+    given-names: "<YOUR FIRST NAME>"
+    orcid: "https://orcid.org/<YOUR ORCID, TBD>"
+    affiliation: "<YOUR INSTITUTION, TBD>"
+repository-code: "<REPOSITORY URL, TBD>"
+url: "<REPOSITORY URL, TBD>"
+license: Apache-2.0
+date-released: "<YYYY-MM-DD, TBD>"
+# doi: "<DOI, TBD — Zenodo mints this on first tagged release; uncomment and fill in then>"
+preferred-citation:
+  type: article
+  title: "<CITATION: anchor article or kappa title, TBD — update once available>"
+  authors:
+    - family-names: "<YOUR LAST NAME>"
+      given-names: "<YOUR FIRST NAME>"
+      orcid: "https://orcid.org/<YOUR ORCID, TBD>"
+      affiliation: "<YOUR INSTITUTION, TBD>"
+  year: <YEAR, TBD>
+  doi: "<DOI, TBD>"
+  url: "<PUBLICATION URL, TBD>"

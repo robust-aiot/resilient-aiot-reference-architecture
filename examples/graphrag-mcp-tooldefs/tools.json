@@ -1,0 +1,55 @@
+{
+  "_comment": "Illustrative example only — adapt to your setup, not a deployable component.",
+  "model": "<MODEL NAME, TBD — the model this MCP server is intended to be used with>",
+  "tools": [
+    {
+      "name": "graph_query",
+      "description": "Look up nodes in the graph store matching a type and attribute filter. Use this to find candidate entities before traversing relationships between them.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "node_type": {
+            "type": "string",
+            "description": "Node type to filter on, e.g. 'device', 'site', 'model' — adapt to your own taxonomy."
+          },
+          "attribute_filter": {
+            "type": "object",
+            "description": "Key/value pairs to match against node attributes.",
+            "additionalProperties": true
+          },
+          "limit": {
+            "type": "integer",
+            "default": 20,
+            "maximum": 200
+          }
+        },
+        "required": ["node_type"]
+      }
+    },
+    {
+      "name": "graph_traverse",
+      "description": "Walk edges outward from a starting node up to a bounded depth, optionally filtered by edge type. Use this to gather local context around a node found via graph_query.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "start_node_id": {
+            "type": "string",
+            "description": "UUID of the node to start traversal from."
+          },
+          "edge_types": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Edge types to follow, e.g. ['located_at', 'derived_from'] — adapt to your own taxonomy. Omit to follow all edge types."
+          },
+          "max_depth": {
+            "type": "integer",
+            "default": 2,
+            "maximum": 5,
+            "description": "Bounded to avoid unbounded graph walks in a single tool call."
+          }
+        },
+        "required": ["start_node_id"]
+      }
+    }
+  ]
+}

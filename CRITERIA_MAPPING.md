@@ -8,7 +8,7 @@ only decisions with a clear, traceable tie to a criterion are listed —
 and it will grow as more of `docs/` is written.
 
 Full definitions of the R1–R5/T1–T6 criteria are provided in
-`<CITATION: anchor article or kappa, TBD — update once available>`.
+the dissertation articles (arXiv preprints; identifiers listed in the [README](README.md)).
 
 | Component / decision | Criteria addressed | Note |
 |---|---|---|

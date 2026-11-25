@@ -31,13 +31,13 @@ independently of that publication.
 
 This repository supports the following article(s):
 
-- TODO: title, journal, DOI (or preprint DOI while under review)
+- The four articles of the dissertation "Resilient and Trustworthy AIoT Systems" (arXiv preprints; identifiers will be added here once posted).
 
 The results in the article were produced with release `v1.0.0`.
 
 A companion repository, `resilient-aiot-synthetic-benchmarks`, holds
 synthetic benchmarks that quantify some of the trade-offs discussed here.
-`<LINK: resilient-aiot-synthetic-benchmarks repository, TBD — update once published>`
+Archived release: [doi:10.5281/zenodo.23776815](https://doi.org/10.5281/zenodo.23776815).
 
 ## Repository layout
 
@@ -57,7 +57,7 @@ synthetic benchmarks that quantify some of the trade-offs discussed here.
 
 Please cite the archived release, not the repository URL:
 
-> A. Klemetti, "resilient-aiot-reference-architecture," v1.0.0, Zenodo, 2026.
+> A. Klemetti, "resilient-aiot-reference-architecture," v1.0.0, Zenodo, 2027.
 > doi:10.5281/zenodo.23774812
 
 GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff).

@@ -1,0 +1,14 @@
+# Illustrative example only — adapt to your setup, not a deployable manifest.
+# Denies all ingress and egress traffic in the namespace by default. Combine
+# with explicit allow rules (see allow-observability-scrape.yaml) for the
+# specific traffic each workload actually needs.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-all
+  namespace: <NAMESPACE, e.g. one workload's namespace on Archetype C>
+spec:
+  podSelector: {}   # applies to every pod in the namespace
+  policyTypes:
+    - Ingress
+    - Egress

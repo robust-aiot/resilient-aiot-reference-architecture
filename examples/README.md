@@ -12,6 +12,12 @@ README stating what it illustrates.
   subscribe → transform → publish pub/sub bridge pattern.
 - [`graphrag-mcp-tooldefs/`](graphrag-mcp-tooldefs/) — generic MCP tool
   definitions exposing graph query/traverse operations.
+- [`network-policy-default-deny/`](network-policy-default-deny/) —
+  default-deny network policy with one explicit allow rule layered on top.
+- [`device-enrollment-record/`](device-enrollment-record/) — a minimal
+  device enrollment/identity record shape, including revocation status.
+- [`time-sync-config/`](time-sync-config/) — an internal-first time-sync
+  configuration with external fallback.
 
 ## Ground rules for anything added here
 

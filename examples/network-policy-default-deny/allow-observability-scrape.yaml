@@ -1,0 +1,23 @@
+# Illustrative example only — adapt to your setup, not a deployable manifest.
+# One explicit allow rule layered on top of default-deny.yaml: permits
+# inbound metrics-scrape traffic from the observability archetype's
+# collector, and nothing else, on the workload's metrics port.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-observability-scrape
+  namespace: <NAMESPACE, same as default-deny.yaml>
+spec:
+  podSelector:
+    matchLabels:
+      app: <WORKLOAD LABEL, e.g. real-time-detector>
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              archetype: observability   # label your Archetype B namespace this way, or adapt
+      ports:
+        - protocol: TCP
+          port: 9100   # example metrics port, adapt to your workload

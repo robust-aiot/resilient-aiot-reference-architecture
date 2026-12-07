@@ -9,6 +9,7 @@
     }
   ],
   "license": "apache-2.0",
+  "notes": "Code (including examples/): Apache-2.0. Data and documentation (including docs/): CC BY 4.0.",
   "access_right": "open",
   "keywords": [
     "AIoT",

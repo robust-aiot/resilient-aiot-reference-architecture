@@ -5,7 +5,7 @@ title: "resilient-aiot-reference-architecture"
 abstract: >-
   Reference architecture artifact and playbooks for resilient and trustworthy AIoT systems on commodity edge hardware, accompanying the dissertation "Resilient and Trustworthy AIoT Systems".
 version: 1.0.0
-date-released: "2027-11-01"
+date-released: "2026-12-07"
 doi: 10.5281/zenodo.23774812
 license: Apache-2.0
 repository-code: "https://github.com/robust-aiot/resilient-aiot-reference-architecture"

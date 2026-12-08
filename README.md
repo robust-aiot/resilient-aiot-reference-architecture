@@ -74,6 +74,8 @@ Tested with: TODO (exact Python and PyYAML versions).
 
 ## License
 
+Copyright 2026 Aarne Klemetti (see [`NOTICE`](NOTICE)).
+
 - Code (including `examples/`): Apache-2.0, see [`LICENSE`](LICENSE).
 - Data and documentation (including `docs/`): CC BY 4.0, see
   [`LICENSE-DATA`](LICENSE-DATA).
